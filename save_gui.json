@@ -1,0 +1,41 @@
+{
+  "coins": 1603,
+  "plots": [
+    {
+      "type": "Button",
+      "planted_at": 1755021623.437527,
+      "grow_time": 4
+    },
+    {
+      "type": "Button",
+      "planted_at": 1755021625.457031,
+      "grow_time": 4
+    }
+  ],
+  "inventory": {
+    "Button": 3,
+    "Shiitake": 0,
+    "Oyster": 0,
+    "Glowcap": 0,
+    "Royal": 0
+  },
+  "storage_capacity": 235,
+  "growth_speed": 0.8280000000000001,
+  "auto_planters": 1,
+  "auto_harvesters": 1,
+  "upgrades": {},
+  "achievements": {
+    "glow_finder": 2,
+    "automation": 1,
+    "farm_hand": 1
+  },
+  "quests": [],
+  "prestige_points": 0,
+  "prestige_level": 0,
+  "prestige_upgrades": {},
+  "_meta": {
+    "total_harvested": 72,
+    "glow_harvested": 22
+  },
+  "market_mod": 1.0
+}
